@@ -1,4 +1,4 @@
-# rules (development version)
+# rules 1.1.0
 
 * `C5_rules()` with the C5.0 engine now passes `C50::C5.0Control()` engine arguments (e.g., `CF`, `winnow`, `fuzzyThreshold`) to the control object; previously they were silently ignored. If `control` is also given, these engine arguments overwrite the matching elements of the control object, with a warning when the control object's value was not the default.
 
