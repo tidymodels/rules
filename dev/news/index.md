@@ -2,6 +2,10 @@
 
 ## rules (development version)
 
+## rules 1.1.0
+
+CRAN release: 2026-11-26
+
 - [`C5_rules()`](https://parsnip.tidymodels.org/reference/C5_rules.html)
   with the C5.0 engine now passes
   [`C50::C5.0Control()`](https://topepo.github.io/C5.0/reference/C5.0Control.html)
