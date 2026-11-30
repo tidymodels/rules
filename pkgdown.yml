@@ -1,10 +1,9 @@
-pandoc: 2.19.2
-pkgdown: 2.0.7
+pandoc: 3.8.3
+pkgdown: 2.2.1
 pkgdown_sha: ~
 articles:
-  cubist-and-rulefit: cubist-and-rulefit.html
-last_built: 2023-03-13T17:25Z
+  articles/cubist-and-rulefit: cubist-and-rulefit.html
+last_built: 2026-11-30T17:00Z
 urls:
   reference: https://rules.tidymodels.org/reference
   article: https://rules.tidymodels.org/articles
-
